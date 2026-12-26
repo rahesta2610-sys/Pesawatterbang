@@ -65,6 +65,10 @@ button.s{background:#7cf}
 #menu{justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;box-sizing:border-box;padding:max(4%,env(safe-area-inset-top,0px)) 4% max(4%,env(safe-area-inset-bottom,0px))}
 #menu>*{flex-shrink:0}#menu>:first-child{margin-top:auto}#menu>:last-child{margin-bottom:auto}
 #logo{width:clamp(72px,13vw,130px);height:auto;aspect-ratio:1;border-radius:16%;box-shadow:0 0 18px #ffffff30,0 4px 14px #0008;pointer-events:none;-webkit-user-drag:none}
+
+/* jarak tombol kanan atas */
+#mu,#cm,#rs{width:2.4em;padding-left:0;padding-right:0;text-align:center}
+#mu{right:calc(1.5% + env(safe-area-inset-right,0px) + 0em)}#cm{right:calc(1.5% + env(safe-area-inset-right,0px) + 3.2em)}#rs{right:calc(1.5% + env(safe-area-inset-right,0px) + 6.4em)}
 </style></head><body>
 <div id="w"><canvas id="c"></canvas><div id="fx"></div><div id="hit"></div>
 <div id="top" class="hud"></div><div id="q" class="hud"></div><div id="msg" class="hud"></div>
