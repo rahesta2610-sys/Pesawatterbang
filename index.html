@@ -192,7 +192,7 @@ function fit(){const w=W.clientWidth||innerWidth,h=W.clientHeight||innerHeight;R
 const inFS=()=>document.fullscreenElement||document.webkitFullscreenElement;
 function reqFS(){try{const e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen;if(f&&!inFS()){const q=f.call(e);if(q&&q.catch)q.catch(()=>{})}}catch(_){}}
 function toggleFS(){try{if(inFS()){const x=document.exitFullscreen||document.webkitExitFullscreen;x&&x.call(document)}else reqFS()}catch(_){}}
-$('fsb').onclick=toggleFS;$('b1').addEventListener('click',reqFS);$('b2').addEventListener('click',reqFS);
+$('fsb').style.display='none'; // fullscreen diatur oleh aplikasi webview
 S.add(new THREE.HemisphereLight(0xffffff,0x3a6a99,.9));const dl=new THREE.DirectionalLight(0xfff2cc,.9);dl.position.set(20,40,30);S.add(dl);
 // sun
 const sun=new THREE.Mesh(new THREE.SphereGeometry(14,16,16),new THREE.MeshBasicMaterial({color:0xfff3a0,fog:false}));sun.position.set(40,45,-280);S.add(sun);
